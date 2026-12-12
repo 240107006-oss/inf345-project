@@ -4,4 +4,4 @@ metadata:
   name: notes-config
 data:
   PORT: "8080"
-  GREETING: "Hello from the final demo!"
+  GREETING: "Hello from Kubernetes!"
