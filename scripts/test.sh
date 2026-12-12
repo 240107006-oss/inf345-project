@@ -63,5 +63,6 @@ else
     record "GET /notes returns 200 with notes list" 1
 fi
 
+record "deliberate failure" 1
 echo "TESTS: $pass/$total"
 [[ "$pass" -eq "$total" ]]
