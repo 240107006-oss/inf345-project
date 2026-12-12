@@ -51,7 +51,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /healthz
-              port: http
+              port: 9999
             periodSeconds: 5
             failureThreshold: 3
           livenessProbe:
